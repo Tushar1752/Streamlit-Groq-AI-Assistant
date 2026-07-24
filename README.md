@@ -33,7 +33,7 @@ An AI-powered chatbot built with Python, Streamlit, and the Groq API. The applic
 
 Clone the repository:
 
-git clone https://github.com/your-username/Groq-AI-Chatbot.git
+git clone https://github.com/Tushar1752/Streamlit-Groq-AI-Assistant.git
 cd Groq-AI-Chatbot
 
 Create a virtual environment:
